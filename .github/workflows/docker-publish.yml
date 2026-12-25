@@ -13,7 +13,7 @@ permissions:
   packages: write
 
 env:
-  IMAGE_NAME: ghcr.io/imlollotv/mcp-pangolin
+  IMAGE_NAME: ghcr.io/nloreee/mcp-pangolin
 
 jobs:
   verify:

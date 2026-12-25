@@ -13,7 +13,7 @@
 
 services:
   mcp-pangolin:
-    image: ghcr.io/imlollotv/mcp-pangolin:latest
+    image: ghcr.io/nloreee/mcp-pangolin:latest
     container_name: mcp-pangolin
     restart: unless-stopped
     read_only: true
@@ -53,7 +53,7 @@ services:
   # Example reference showing how nloreee-mcp connects to mcp-pangolin
   # (in production, adapt your existing nloreee-mcp docker-compose.yml):
   # nloreee-mcp:
-  #   image: ghcr.io/imlollotv/nloreee-mcp:latest
+  #   image: ghcr.io/nloreee/nloreee-mcp:latest
   #   container_name: nloreee-mcp
   #   restart: unless-stopped
   #   environment:
